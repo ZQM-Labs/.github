@@ -4,7 +4,7 @@ ZQM Labs develops browser-first, location-based scavenger-hunt games and the que
 
 > **ZQM Computing develops reusable open-source geospatial capabilities and infrastructure patterns. ZQM Labs puts selected capabilities into practice as location-based games and community experiences.**
 
-[Try the exploratory Wisp’s Lost Lanterns demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [Studio website](https://zqmlabs.com)
+[Try the exploratory Wisp’s Lost Lanterns demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [ZQM Computing organization profile](https://github.com/ZQM-Computing)
 
 ZQM Labs focuses on playful experiences in real places, with browser-first delivery and practical tools for creating, validating, hosting, and improving quests. A local pilot or example is not a promise of availability in other locations.
 
@@ -15,7 +15,7 @@ ZQM Labs focuses on playful experiences in real places, with browser-first deliv
 | **[ZQM Computing](https://github.com/ZQM-Computing)** | Develops reusable open-source geospatial capabilities, technical patterns, and infrastructure; professional GIS services help fund the open work. |
 | **[ZQM Labs](https://github.com/ZQM-Labs)** | Puts selected capabilities into practice through location-based games, browser quests, and community experiences. |
 
-Both organizations share branding, [zqmlabs.com](https://zqmlabs.com), and the tagline **Play more. Plan less.** They remain separate projects with distinct audiences and responsibilities.
+Both organizations share branding, [zqmlabs.com](https://zqmlabs.com), and the tagline **Play more. Plan less.** They remain separate projects with distinct audiences and responsibilities. See the [ZQM Computing organization profile](https://github.com/ZQM-Computing) for open-source geospatial work and services.
 
 ## Start here
 
@@ -96,7 +96,7 @@ ZQM Labs is maintained by a solo maintainer. Project maturity and review capacit
 
 [**ZQM Computing**](https://github.com/ZQM-Computing) develops open-source geospatial tools, technical patterns, cookbooks, and infrastructure. Selected methods may support Labs experiences, but not every Computing project is part of a game or deployed in a player-facing product.
 
-[Browse ZQM Computing repositories](https://github.com/ZQM-Computing?tab=repositories) · [Geospatial Cookbook Index](https://github.com/ZQM-Computing/geospatial-cookbooks)
+[Read the ZQM Computing organization profile](https://github.com/ZQM-Computing) · [Browse ZQM Computing repositories](https://github.com/ZQM-Computing?tab=repositories) · [Geospatial Cookbook Index](https://github.com/ZQM-Computing/geospatial-cookbooks)
 
 ---
 
