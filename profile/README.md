@@ -4,7 +4,7 @@ ZQM Labs develops browser-first, location-based scavenger-hunt games and the que
 
 > **ZQM Computing develops reusable open-source geospatial capabilities and infrastructure patterns. ZQM Labs puts selected capabilities into practice as location-based games and community experiences.**
 
-[Try the Wisp’s Lost Lanterns demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [Studio website](https://zqmlabs.com)
+[Try the exploratory Wisp’s Lost Lanterns demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [Studio website](https://zqmlabs.com)
 
 ZQM Labs focuses on playful experiences in real places, with browser-first delivery and practical tools for creating, validating, hosting, and improving quests. A local pilot or example is not a promise of availability in other locations.
 
