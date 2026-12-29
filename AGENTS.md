@@ -4,7 +4,7 @@
 - Repository: `ZQM-Labs/.github`
 - Brand context: ZQM Labs; verify actual ownership for shared or legacy components.
 - Visibility at installation: public.
-- Repository role: ZQM Labs repository. Establish its actual purpose and canonical ownership from README, source tree, ADRs, and current consumers before changing behavior or interfaces.
+- Repository role: Public ZQM Labs organization community-health and shared workflow/defaults repository, including the public organization profile and reusable contributor/security/community documentation; not a product runtime or private policy store.
 
 ## Institutional context
 This is a public repository: include only approved public information. Do not copy private institutional records, client data, internal architecture, private endpoints, or operational details here. Request authorized context from the owner if nonpublic decisions are needed.
@@ -25,3 +25,8 @@ This is a public repository: include only approved public information. Do not co
 - Confirm scope and behavior from current source, not the repository name alone.
 - Update docs/provenance when interfaces, schemas, datasets, procedures, or public claims change.
 - Report outcome, evidence, blockers, and next action.
+
+## Repository-specific operating boundaries
+- Keep public profile and community-health content specific to ZQM Labs. Do not merge ZQM Computing consulting claims or private cross-brand operational details into the Labs organization profile.
+- Verify links and workflow adoption in consuming repositories; presence here does not prove that every repository enables or enforces the same checks.
+- Do not publish secrets, private endpoints, personal data, internal deployment details, or unapproved claims about game hosting, events, checkout, or fulfillment.
