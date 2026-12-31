@@ -71,3 +71,8 @@ python scripts/check_docs.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## ZQM maintainer workflow
+
+ZQM maintainer/authorized-agent work requires an institutional-governance pre-flight before every work unit and a documented post-flight after every outcome, including research, planning, audits, implementation, no-change, blocked, and deferred work. If required context is unavailable, affected work is blocked. Material changes use branches and pull requests; this notice does not authorize merges or deployments. The institutional source is private and intentionally not linked from this public repository.
