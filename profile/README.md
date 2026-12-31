@@ -4,26 +4,28 @@ ZQM Labs develops browser-first, location-based scavenger-hunt games and the que
 
 > **ZQM Computing develops reusable open-source geospatial capabilities and infrastructure patterns. ZQM Labs puts selected capabilities into practice as location-based games and community experiences.**
 
-[Try the exploratory Wisp’s Lost Lanterns demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [ZQM Computing organization profile](https://github.com/ZQM-Computing)
+[Play the free Wisp’s Lost Lanterns browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game information](https://zqmlabs.com/games/hunt-for-wisps/) · [Browse Labs repositories](https://github.com/ZQM-Labs?tab=repositories) · [ZQM Computing profile](https://github.com/ZQM-Computing)
 
 ZQM Labs focuses on playful experiences in real places, with browser-first delivery and practical tools for creating, validating, hosting, and improving quests. A local pilot or example is not a promise of availability in other locations.
 
-## How the organizations fit together
+## How ZQM Computing and ZQM Labs fit together
 
-| Organization | Purpose |
+| Project | Purpose |
 | --- | --- |
 | **[ZQM Computing](https://github.com/ZQM-Computing)** | Develops reusable open-source geospatial capabilities, technical patterns, and infrastructure; professional GIS services help fund the open work. |
 | **[ZQM Labs](https://github.com/ZQM-Labs)** | Puts selected capabilities into practice through location-based games, browser quests, and community experiences. |
 
-Both organizations share branding, [zqmlabs.com](https://zqmlabs.com), and the tagline **Play more. Plan less.** They remain separate projects with distinct audiences and responsibilities. See the [ZQM Computing organization profile](https://github.com/ZQM-Computing) for open-source geospatial work and services.
+Both share branding, [zqmlabs.com](https://zqmlabs.com), and the tagline **Play more. Plan less.** They remain separate projects with distinct audiences and responsibilities. See the [ZQM Computing profile](https://github.com/ZQM-Computing) for open-source geospatial work and services.
 
 ## Start here
 
-**For players**
-- **[Wisp’s Lost Lanterns browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1)** — try the exploratory scavenger-hunt route.
+### For players
+
+- **[Wisp’s Lost Lanterns browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1)** — play the complete six-stop demo trail in your browser; no paid kit or access code is required, and progress is stored on the current device.
 - **[Wisp’s Lost Lanterns game information](https://zqmlabs.com/games/hunt-for-wisps/)** — read about the game and its checkpoint experience.
 
-**For developers and contributors**
+### For developers and contributors
+
 - **[Quest Player](https://github.com/ZQM-Labs/quest-player)** — browser-based quest-player experience and client behavior.
 - **[Quest Packs](https://github.com/ZQM-Labs/quest-packs)** — structured quest-pack content and examples.
 - **[Quest Authoring](https://github.com/ZQM-Labs/quest-authoring)** — content format, authoring guidance, and validation.
@@ -37,13 +39,13 @@ For prospective hosts, review the organizer tooling and confirm scope, actual av
 
 | Area | Current entry point | Status boundary |
 | --- | --- | --- |
-| **Wisp’s Lost Lanterns** | [Browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game page](https://zqmlabs.com/games/hunt-for-wisps/) | Exploratory, self-guided demo route; not proof of paid booking, event dates, local availability, or full production fulfillment |
+| **Wisp’s Lost Lanterns** | [Browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1) · [Game page](https://zqmlabs.com/games/hunt-for-wisps/) | Free, self-guided demo of the complete six-stop trail; paid-kit checkout is currently paused, so the demo is not proof of a paid booking, event dates, local availability, or production fulfillment |
 | **Player and content** | [Quest Player](https://github.com/ZQM-Labs/quest-player) · [Quest Packs](https://github.com/ZQM-Labs/quest-packs) | Public source, content, and tests; verify current release evidence before treating integrations as deployed |
 | **Authoring and validation** | [Quest Authoring](https://github.com/ZQM-Labs/quest-authoring) | Authoring format and validation tooling; check repository documentation and tests for supported behavior |
 | **Host operations** | [Organizer Toolkit](https://github.com/ZQM-Labs/organizer-toolkit) | Host-facing workflows; does not itself establish hosting availability, checkout, or customer delivery |
 | **Quality and accessibility** | [Playtests](https://github.com/ZQM-Labs/playtests) | Test practices and findings; not proof that every device, location, or accessibility need has been field-validated |
 
-Wisp’s Lost Lanterns uses a one-phone-per-team browser-quest concept with six lanterns and configurable scare levels. The demo is exploratory. Its availability does not confirm event dates, supported language coverage, paid booking, or production readiness.
+Wisp’s Lost Lanterns uses a one-phone-per-team browser quest with six lantern stops and four selectable scare levels. The free demo plays the complete six-stop trail without a paid kit or access code. It is a software demo, not a field-tested organizer kit: paid-kit checkout is currently paused, and demo availability does not confirm event dates, supported language coverage, a paid booking, or production readiness. Confirm any future kit, date, route, venue, and fulfillment arrangements before announcing an event.
 
 ## How the project pieces fit together
 
@@ -84,7 +86,7 @@ See the [ZQM Labs Cookbook Catalog](https://github.com/ZQM-Labs/.github/blob/mai
 
 ## Contribute
 
-- Read the [contribution guidelines](https://github.com/ZQM-Labs/.github/blob/main/CONTRIBUTING.md).
+- Read the [contribution guidelines](https://github.com/ZQM-Labs/.github/blob/main/CONTRIBUTING.md) and the [support guide](../SUPPORT.md).
 - Review the [security policy](https://github.com/ZQM-Labs/.github/blob/main/SECURITY.md) before reporting vulnerabilities.
 - Follow the [Code of Conduct](https://github.com/ZQM-Labs/.github/blob/main/CODE_OF_CONDUCT.md).
 - For defects, include reproduction steps, environment details, expected behavior, and observed behavior. Label assumptions separately from verified findings.
@@ -92,11 +94,11 @@ See the [ZQM Labs Cookbook Catalog](https://github.com/ZQM-Labs/.github/blob/mai
 
 ZQM Labs is maintained by a solo maintainer. Project maturity and review capacity vary by repository; consult each project for its current status.
 
-## Related organization
+## Related project
 
 [**ZQM Computing**](https://github.com/ZQM-Computing) develops open-source geospatial tools, technical patterns, cookbooks, and infrastructure. Selected methods may support Labs experiences, but not every Computing project is part of a game or deployed in a player-facing product.
 
-[Read the ZQM Computing organization profile](https://github.com/ZQM-Computing) · [Browse ZQM Computing repositories](https://github.com/ZQM-Computing?tab=repositories) · [Geospatial Cookbook Index](https://github.com/ZQM-Computing/geospatial-cookbooks)
+[Read the ZQM Computing profile](https://github.com/ZQM-Computing) · [Browse ZQM Computing repositories](https://github.com/ZQM-Computing?tab=repositories) · [Geospatial Cookbook Index](https://github.com/ZQM-Computing/geospatial-cookbooks)
 
 ---
 

@@ -1,15 +1,18 @@
 # AGENTS.md — ZQM-Labs/.github
 
 ## Identity
+
 - Repository: `ZQM-Labs/.github`
 - Brand context: ZQM Labs; verify actual ownership for shared or legacy components.
 - Visibility at installation: public.
 - Repository role: Public ZQM Labs organization community-health and shared workflow/defaults repository, including the public organization profile and reusable contributor/security/community documentation; not a product runtime or private policy store.
 
 ## Institutional context
+
 This is a public repository: include only approved public information. Do not copy private institutional records, client data, internal architecture, private endpoints, or operational details here. Request authorized context from the owner if nonpublic decisions are needed.
 
 ## Rules
+
 1. Read this file, README, contribution guidance, local instructions, and relevant source before changes. Stricter local instructions take precedence.
 2. Preserve disclaimers, privacy/licensing notices, synthetic-data labels, evidence limitations, and statements of what the system does not prove.
 3. Do not invent capabilities, metrics, provenance, test results, production readiness, live hosting, scheduled events, checkout, fulfillment, or deployment state.
@@ -22,11 +25,13 @@ This is a public repository: include only approved public information. Do not co
 10. Keep Computing and Labs distinct. Cross-brand dependencies require explicit ownership, interface, and data-flow contracts.
 
 ## Acceptance
+
 - Confirm scope and behavior from current source, not the repository name alone.
 - Update docs/provenance when interfaces, schemas, datasets, procedures, or public claims change.
 - Report outcome, evidence, blockers, and next action.
 
 ## Repository-specific operating boundaries
+
 - Keep public profile and community-health content specific to ZQM Labs. Do not merge ZQM Computing consulting claims or private cross-brand operational details into the Labs organization profile.
 - Verify links and workflow adoption in consuming repositories; presence here does not prove that every repository enables or enforces the same checks.
 - Do not publish secrets, private endpoints, personal data, internal deployment details, or unapproved claims about game hosting, events, checkout, or fulfillment.
