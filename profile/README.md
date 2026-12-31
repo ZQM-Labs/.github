@@ -19,11 +19,11 @@ Both share branding, [zqmlabs.com](https://zqmlabs.com), and the tagline **Play 
 
 ## Start here
 
-**For players**
+### For players
 - **[Wisp’s Lost Lanterns browser demo](https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1)** — play the complete six-stop demo trail in your browser; no paid kit or access code is required, and progress is stored on the current device.
 - **[Wisp’s Lost Lanterns game information](https://zqmlabs.com/games/hunt-for-wisps/)** — read about the game and its checkpoint experience.
 
-**For developers and contributors**
+### For developers and contributors
 - **[Quest Player](https://github.com/ZQM-Labs/quest-player)** — browser-based quest-player experience and client behavior.
 - **[Quest Packs](https://github.com/ZQM-Labs/quest-packs)** — structured quest-pack content and examples.
 - **[Quest Authoring](https://github.com/ZQM-Labs/quest-authoring)** — content format, authoring guidance, and validation.
