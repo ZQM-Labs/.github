@@ -10,6 +10,8 @@ Thank you for your interest in contributing to ZQM Labs — Z's Quests & Mischie
 4. Push to the branch (`git push origin feature/your-feature`)
 5. Open a Pull Request
 
+Automated checks in this repository do not run on pull requests from forks. A maintainer reviews fork contributions first and runs checks through a maintainer-controlled path when appropriate, so a fork pull request with no checks is expected rather than a sign that it was overlooked. Please do not ask for workflow runs to be approved before that review.
+
 ## Code Standards
 
 - Follow existing code style
@@ -33,9 +35,9 @@ Thank you for your interest in contributing to ZQM Labs — Z's Quests & Mischie
 - No disclosure of private buyer data or keys
 - No adversarial changes to evidence or provenance artifacts
 
-## Questions?
+## Questions and support
 
-Open an issue or discussion in the repository.
+See [SUPPORT.md](SUPPORT.md) for where to ask questions, report problems with a game or repository, and reach the maintainer through already-public contact routes. For security vulnerabilities, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
 ---
 

@@ -57,10 +57,6 @@ defaults: repositories in the ZQM-Labs org that don't carry their own
 contributing guide, code of conduct, or issue/PR templates inherit these.
 The org profile itself lives in `profile/README.md`.
 
-## License
-
-MIT — see [LICENSE](LICENSE).
-
 ## Validation
 
 This repository uses GitHub Actions for continuous integration. See the [Actions tab](https://github.com/ZQM-Labs/.github/actions) for workflow runs.
@@ -71,3 +67,7 @@ To validate locally:
 # Run documentation checks
 python scripts/check_docs.py
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
